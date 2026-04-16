@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form class="card" onsubmit="submitTiket(event)">
+        <h3>Perusahaan Travel IBIK Abadi</h3>
+        <div class="input-sect">
+          <label for="nama">Nama: </label>
+          <input type="text" name="nama" id="nama" />
+        </div>
+        <div class="input-sect">
+          <label for="tujuan">Tujuan: </label>
+          <select name="tujuan" id="tujuan">
+            <option value="">-- Pilih Kota Tujuan --</option>
+            <option value="jakarta">Jakarta</option>
+            <option value="solo">Solo</option>
+            <option value="surabaya">Surabaya</option>
+          </select>
+        </div>
+        <div class="input-sect">
+          <label for="kelas">Kelas: </label>
+          <select name="kelas" id="kelas">
+            <option value="">-- Pilih Kelas --</option>
+            <option value="eksekutif">Eksekutif</option>
+            <option value="bisnis">Bisnis</option>
+            <option value="ekonomi">Ekonomi</option>
+          </select>
+        </div>
+        <div class="input-sect">
+          <label for="jml-tiket">Jumlah Tiket: </label>
+          <input type="number" name="jml-tiket" id="jml-tiket" />
+        </div>
+        <div class="input-sect">
+          <label for="status-member">Status Member: </label>
+          <input
+            type="radio"
+            name="status-member"
+            id="status-member"
+            value="member"
+          />Member
+          <input
+            type="radio"
+            name="status-member"
+            id="status-member"
+            value="bukan-member"
+          />Bukan Member
+        </div>
+        <div class="button-sect">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+      <div class="card">
+        <h3>Hasil</h3>
+        <div class="output-sect">
+          <span><b>Harga Tiket: </b><span id="output-harga"></span></span>
+          <span><b>Subtotal: </b><span id="output-subtotal"></span></span>
+          <span><b>Diskon: </b><span id="output-diskon"></span></span>
+          <span><b>Total Bayar: </b><span id="output-total"></span></span>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

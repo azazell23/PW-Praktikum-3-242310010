@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Form Data Mahasiswa</h1>
+    <div style="display: flex; flex-direction: row; gap: 20vw">
+      <form
+        onsubmit="tampilkanData(event)"
+        style="display: flex; flex-direction: column; max-width: 20vw; gap: 5px"
+      >
+        <label for="nim">NIM: </label>
+        <input type="text" name="nim" id="nim" />
+        <label for="nama">Nama: </label>
+        <input type="text" name="nama" id="nama" />
+        <div>
+          <label for="j-k">Jenis Kelamin:</label>
+          <input type="radio" name="j-k" id="j-k" value="Perempuan" />Perempuan
+          <input type="radio" name="j-k" id="j-k" value="Pria" />Pria
+        </div>
+        <div>
+          <label for="agama">Agama: </label>
+          <select name="agama" id="agama">
+            <option value="">Pilih Agama</option>
+            <option value="Islam">Islam</option>
+            <option value="Kristen">Kristen</option>
+            <option value="Katolik">Katolik</option>
+            <option value="Hindu">Hindu</option>
+            <option value="Buddha">Buddha</option>
+            <option value="Konghucu">Konghucu</option>
+          </select>
+        </div>
+        <div>
+          <label for="status">Status: </label>
+          <input type="radio" name="status" id="status" value="Belum Menikah" />Belum Menikah
+          <input type="radio" name="status" id="status" value="Sudah Menikah" />Sudah Menikah
+        </div>
+        <div>
+          <label for="jurusan">Jurusan:</label>
+          <select name="jurusan" id="jurusan">
+            <option value="">Pilih Jurusan</option>
+            <option value="Teknologi Informasi">Teknologi Informasi</option>
+            <option value="Sistem Informasi">Sistem Informasi</option>
+            <option value="Pariwisata">Pariwisata</option>
+          </select>
+        </div>
+        <label for="komentar">Komentar:</label>
+        <textarea name="komentar" id="komentar" required></textarea>
+        <button type="Submit">Submit Data</button>
+      </form>
+      <div>
+        <h3>Data Mahasiswa:</h3>
+        <p><strong>NIM:</strong> <spanl id="out-nim"></span></p>
+        <p><strong>Nama:</strong> <spanl id="out-nama"></span></p>
+        <p><strong>Jenis Kelamin:</strong> <spanl id="out-jk"></span></p>
+        <p><strong>Agama:</strong> <spanl id="out-agama"></span></p>
+        <p><strong>Status:</strong> <spanl id="out-status"></span></p>
+        <p><strong>Jurusan:</strong> <spanl id="out-jurusan"></span></p>
+        <p><strong>Komentar:</strong> <spanl id="out-komentar"></span></p>
+      </div>
+    </div>
+
+    <script>
+        function tampilkanData(e) {
+            event.preventDefault(e);
+
+            const nim = document.getElementById("nim").value;
+            document.getElementById("out-nim").innerText = nim;
+
+            const nama = document.getElementById("nama").value;
+            document.getElementById("out-nama").innerText = nama;
+
+            const jenisKelamin = document.getElementsByName("j-k");
+            jenisKelamin.forEach(val => {
+                if (val.checked) document.getElementById("out-jk").innerText = val.value;
+            })
+
+            const agama = document.getElementById("agama").value;
+            document.getElementById("out-agama").innerText = agama;
+            
+            const status = document.getElementsByName("status");
+            status.forEach(val => {
+                if (val.checked) document.getElementById("out-status").innerText = val.value;
+            })
+
+            const jurusan = document.getElementById("jurusan").value;
+            document.getElementById("out-jurusan").innerText = jurusan;
+
+            const komentar = document.getElementById("komentar").value;
+            document.getElementById("out-komentar").innerText = komentar;
+        }
+    </script>
+  </body>
+</html>

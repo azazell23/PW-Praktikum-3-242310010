@@ -1,0 +1,75 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+body {
+  margin: 0;
+}
+
+body {
+  margin: 5vw 40vw;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border: 1px black solid;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+.input-sect {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.button-sect {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+button {
+  padding: 0.5rem;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-color: #24a0ed;
+  transition: all ease-in-out 0.2s;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d81bf;
+}
+
+input {
+  border-radius: 5px;
+  padding: 0.3rem;
+  border: 1px black solid;
+}
+
+h3 {
+  width: 100%;
+  text-align: center;
+}
+
+input {
+  max-width: 60%;
+}

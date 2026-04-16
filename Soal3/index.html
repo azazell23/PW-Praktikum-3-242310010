@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form class="card" onsubmit="submitFactorial(event)">
+        <h3>Perhitungan Faktorial</h3>
+        <div class="input-sect">
+          <label for="n-factorial">Input N: </label>
+          <input type="text" name="n-factorial" id="n-factorial" />
+        </div>
+        <div class="button-sect">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+
+        <span><b>Result:</b> <span id="factorial-result"></span></span>
+      </form>
+      <form class="card" onsubmit="submitSeries(event)">
+        <h3>Perhitungan Jumlah Deret</h3>
+        <div class="input-sect">
+          <label for="n-series">Input N: </label>
+          <input type="text" name="n-series" id="n-series" />
+        </div>
+        <div class="input-sect">
+          <label for="a-series">Input a: </label>
+          <input type="text" name="a-series" id="a-series" />
+        </div>
+        <div class="input-sect">
+          <label for="b-series">Input b: </label>
+          <input type="text" name="b-series" id="b-series" />
+        </div>
+        <div class="button-sect">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+        <span><b>Result:</b> <span id="series-result"></span></span>
+      </form>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

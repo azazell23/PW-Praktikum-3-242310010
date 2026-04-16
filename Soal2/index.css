@@ -1,0 +1,34 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+body {
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4rem;
+  margin: 10vh 37vw;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.output-sect {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
